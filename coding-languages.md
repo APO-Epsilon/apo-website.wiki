@@ -8,19 +8,19 @@ https://www.udemy.com/draft/153050/#/ <br/>
 https://www.youtube.com/playlist?list=PL081AC329706B2953 <br/>
 http://www.codecademy.com/ <br/>
 
-PHP:
-https://www.udemy.com/getting-started-with-php-programming/#/
-https://www.youtube.com/playlist?list=PL442FA2C127377F07
-http://www.codecademy.com/
+PHP: <br/>
+https://www.udemy.com/getting-started-with-php-programming/#/ <br/>
+https://www.youtube.com/playlist?list=PL442FA2C127377F07 <br/>
+http://www.codecademy.com/ <br/>
 
-CSS:
-https://www.youtube.com/playlist?list=PLC1322B5A0180C946
-http://www.codecademy.com/
+CSS: <br/>
+https://www.youtube.com/playlist?list=PLC1322B5A0180C946 <br/>
+http://www.codecademy.com/ <br/>
 
-mySQL:
-https://www.youtube.com/playlist?list=PL32BC9C878BA72085
+mySQL: <br/>
+https://www.youtube.com/playlist?list=PL32BC9C878BA72085 <br/>
 
-Javascript:
-https://www.youtube.com/playlist?list=PL46F0A159EC02DF82
-http://www.codecademy.com/
+Javascript: <br/>
+https://www.youtube.com/playlist?list=PL46F0A159EC02DF82 <br/>
+http://www.codecademy.com/ <br/>
 There is also a book in the library on the subject.
