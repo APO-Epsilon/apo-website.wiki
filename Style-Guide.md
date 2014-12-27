@@ -1,6 +1,6 @@
 Before continuing, you should have a general understanding for specificity, the [SCSS](http://sass-lang.com/) syntax, and [KSS](http://warpspire.com/kss/) documentation.
 
-    <h1>CSS</h1>
+<h1>CSS</h1>
 
 <p>Welcome to the GitHub CSS Styleguide—it's pretty rad. Before continuing, you should have a general understanding for <strong>specificity</strong>, the <a href="http://sass-lang.com"><strong>SCSS</strong></a> syntax, and <a href="https://github.com/kneath/kss"><strong>KSS</strong></a> documentation.</p>
 
