@@ -31,27 +31,27 @@ Document styles with KSS.
 
 Here are some good examples that apply the above guidelines:
 
-`// Example of good basic formatting practices`
-`.styleguide-format {`
-  `color: #000;`
-  `background-color: rgba(0, 0, 0, .5);`
-  `border: 1px solid #0f0;`
-`}`
+// Example of good basic formatting practices
+.styleguide-format {
+  color: #000;
+  background-color: rgba(0, 0, 0, .5);
+  border: 1px solid #0f0;
+}
 
-`// Example of individual selectors getting their own lines (for error reporting)`
-`.multiple,`
-`.classes,`
-`.get-new-lines {`
-  `display: block;`
-`}`
+// Example of individual selectors getting their own lines (for error reporting)
+.multiple,
+.classes,
+.get-new-lines {
+  display: block;
+}
 
-`// Avoid unnecessary shorthand declarations`
-`.not-so-good {`
-  `margin: 0 0 20px;`
-`}`
-`.good {`
-  `margin-bottom: 20px;`
-`}`
+// Avoid unnecessary shorthand declarations
+.not-so-good {
+  margin: 0 0 20px;
+}
+.good {
+  margin-bottom: 20px;
+}
 
 ###File organization
 
@@ -126,23 +126,25 @@ Good candidates for ids: header, footer, modal popups.
 Bad candidates for ids: navigation, item listings, item view pages (ex: issue view).
 When styling a component, start with an element + class namespace (prefer class names over ids), prefer direct descendant selectors by default, and use as little specificity as possible. Here is a good example:
 
-<ul class="category-list">
-  <li class="item">Category 1</li>
-  <li class="item">Category 2</li>
-  <li class="item">Category 3</li>
-</ul>
-.category-list { // element + class namespace
+    <ul class="category-list">
+      <li class="item">Category 1</li>
+      <li class="item">Category 2</li>
+      <li class="item">Category 3</li>
+    </ul>
 
-  // Direct descendant selector > for list items
-  > li {
-    list-style-type: disc;
-  }
 
-  // Minimal specificity for all links
-  a {
-    color: #f00;
-  }
-}
+    .category-list { // element + class namespace
+    
+      // Direct descendant selector > for list items
+      > li {
+        list-style-type: disc;
+      }
+    
+      // Minimal specificity for all links
+      a {
+        color: #f00;
+      }
+    }
 ###CSS Specificity guidelines
 
 If you must use an id selector (#selector) make sure that you have no more than one in your rule declaration. A rule like #header .search #quicksearch { ... } is considered harmful.
