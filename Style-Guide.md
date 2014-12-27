@@ -1,4 +1,4 @@
-Before continuing, you should have a general understanding for **specificity**, the [SCSS](http://sass-lang.com/) syntax, and [KSS](http://warpspire.com/kss/) documentation.
+Before continuing, you should have a general understanding for **specificity**, the [SCSS](http://sass-lang.com/) syntax, and [KSS](http://warpspire.com/kss/) documentation. Most of this is copied from [Github's style guide](https://github.com/styleguide/css), check there for more in depth info.
 
 <h1>CSS</h1>
 
