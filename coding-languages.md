@@ -2,6 +2,8 @@ The basics
 
 In order to understand the coding behind webpages, you need to know what languages we are using. The websites included can help you start to get an understanding of the different web languages.
 
+Tutorial site for most languages: http://www.w3schools.com/
+
 HTML: <br/>
 https://www.youtube.com/user/02geek/playlists <br/>
 https://www.udemy.com/draft/153050/#/ <br/>
