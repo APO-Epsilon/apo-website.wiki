@@ -1,0 +1,1 @@
+Common Issues that may happen when being webmaster and how to fix them.
