@@ -1,5 +1,7 @@
 Before continuing, you should have a general understanding for **specificity**, the [SCSS](http://sass-lang.com/) syntax, and [KSS](http://warpspire.com/kss/) documentation. Most of this is copied from [Github's style guide](https://github.com/styleguide/css), check there for more in depth info.
 
+Here's a good guide on how to properly design an UI: [7 Rules for creating UI's](https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
+
 <h1>CSS</h1>
 
 <h2>Coding style</h2>
