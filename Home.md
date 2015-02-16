@@ -1,3 +1,4 @@
 Welcome to the apo-website wiki!
 
-This guide should give you a basic understanding of what it takes to understand our website!
+The wiki is written/styled with markdown format, here is a guide on how to use markdown format.
+[daringfireball.net/projects/markdown/basics](http://daringfireball.net/projects/markdown/basics)
