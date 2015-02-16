@@ -1,1 +1,0 @@
-So that you know how to change the current semester on the website.
