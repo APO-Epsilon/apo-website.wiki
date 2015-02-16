@@ -1,7 +1,8 @@
 If you ever need any help learning about the website or any other questions feel free to shoot any of the previous webmasters an email.
 
-Austin Stuart
-als4462@truman.edu
+###Austin Stuart
+[als4462@truman.edu](als4462@truman.edu)
 
-Dale Race
-dcr3168@truman.edu
+###Dale Race
+[race.dale@gmail.com](race.dale@gmail.com)
+[https://github.com/racedale](https://github.com/racedale)
