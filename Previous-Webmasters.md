@@ -9,3 +9,6 @@ If you ever need any help learning about the website or any other questions feel
 ###Dale Race
 [race.dale@gmail.com](race.dale@gmail.com)
 [https://github.com/racedale](https://github.com/racedale)
+
+###WYATT MANSELL
+[wjm4572@truman.edu](wjm4572@truman.edu)
