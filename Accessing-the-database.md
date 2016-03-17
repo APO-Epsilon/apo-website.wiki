@@ -1,2 +1,2 @@
-There are several ways to access the website, the old site name [apo.truman.edu](apo.truman.edu), which will redirect the you to [www.apoepsilon.org](www.apoepsilon.org)
-Also if you are trying to access the mySQL tables, they will be found under [www.apoepsilon.org/phpmyadmin/](www.apoepsilon.org/phpmyadmin/), the password can be found in your Google-drive on your email.
+The website name is [apo.truman.edu](apo.truman.edu)
+Also if you are trying to access the mySQL tables, they will be found under [www.mysql.truman.edu/phpmyadmin/](www.mysql.truman.edu/phpmyadmin), the password can be found in your Google-drive on your email.
