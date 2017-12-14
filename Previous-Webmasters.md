@@ -12,3 +12,6 @@ If you ever need any help learning about the website or any other questions feel
 
 ###WYATT MANSELL
 [wjm4572@truman.edu](wjm4572@truman.edu)
+
+###Aakash Adhikari
+[aa6423@truman.edu](aa6423@truman.edu)
